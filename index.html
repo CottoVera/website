@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="tr" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CottoVera - Bebek Modası</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&amp;family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+html, body { height: 100%; margin: 0; }
+body { font-family: 'Quicksand', sans-serif; background: #faf8f6; }
+.font-display { font-family: 'Montserrat', sans-serif; }
+.reveal { opacity: 0; animation: fadeIn 0.8s ease forwards; }
+.reveal-d1 { animation-delay: 0.2s; }
+.reveal-d2 { animation-delay: 0.4s; }
+.reveal-d3 { animation-delay: 0.6s; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes softFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.float-soft { animation: softFloat 4s ease-in-out infinite; }
+.product-img-wrapper {
+  overflow: hidden;
+  border-radius: 20px;
+}
+.product-img-wrapper img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+.store-btn {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+.store-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.1);
+  transition: left 0.3s ease;
+}
+.store-btn:hover::before {
+  left: 100%;
+}
+.store-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full overflow-auto">
+  <div id="app" class="w-full min-h-full" style="background: #faf8f6; color: #2d2d2d;">
+   <!-- NAV -->
+   <nav class="fixed top-0 left-0 w-full z-50 backdrop-blur-md" style="background: rgba(250,248,246,0.95); border-bottom: 1px solid rgba(232,192,176,0.2);">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+     <div id="brand-name" class="font-display text-2xl font-800 tracking-tight" style="color: #e8c0b0;">
+      CottoVera
+     </div>
+     <div class="hidden md:flex items-center gap-8">
+      <a href="#magaza" class="text-sm font-600 opacity-70 hover:opacity-100 transition" style="color: #2d2d2d;">Mağazalar</a>
+     </div><button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Menü"> <i data-lucide="menu" class="w-6 h-6" style="color: #2d2d2d;"></i> </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 flex flex-col gap-3">
+     <a href="#koleksyon" class="text-sm font-600 py-2" style="color: #2d2d2d;">Koleksiyon</a> <a href="#magaza" class="text-sm font-600 py-2" style="color: #2d2d2d;">Mağazalar</a>
+    </div>
+   </nav><!-- HERO -->
+   <section class="min-h-screen pt-20 flex flex-col items-center justify-center px-6" style="background: linear-gradient(135deg, #faf8f6 0%, #f5f0ed 100%);">
+    <div class="max-w-3xl mx-auto text-center space-y-6">
+     <p class="reveal text-sm font-700 uppercase tracking-[0.2em]" style="color: #e8c0b0;">Bebek Modası</p>
+     <h1 id="brand-title" class="reveal reveal-d1 font-display text-5xl md:text-7xl font-800 leading-tight" style="color: #2d2d2d;">CottoVera</h1>
+     <p id="hero-text" class="reveal reveal-d2 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto" style="color: #666;">Doğal, yumuşak ve konforlu. Bebeğinizin hassas cildi için sevgi dolu bir başlangıç sunar.</p>
+    </div>
+   </section><!-- MAĞAZALAR -->
+   <section id="magaza" class="py-24 px-6" style="background: #faf8f6;">
+    <div class="max-w-3xl mx-auto text-center">
+     <p class="text-sm font-700 uppercase tracking-[0.2em] mb-4" style="color: #e8c0b0;">Hemen Alışveriş Yap</p>
+     <h2 class="font-display text-4xl md:text-5xl font-800 mb-16" style="color: #2d2d2d;">Resmi Mağazalarımız</h2>
+     <div class="grid md:grid-cols-2 gap-6">
+      <!-- Trendyol --> <a href="https://ty.gl/4vhbissh169dq" target="_blank" rel="noopener noreferrer" class="store-btn group p-8 rounded-2xl text-center transform transition-all" style="background: linear-gradient(135deg, #e8c0b0, #f5d5c8); border: 2px solid rgba(232,192,176,0.3);">
+       <div class="space-y-4">
+        <div class="flex justify-center">
+         <div class="w-16 h-16 rounded-xl flex items-center justify-center" style="background: rgba(255,255,255,0.6);">
+          <i data-lucide="shopping-bag" class="w-8 h-8" style="color: #e8c0b0;"></i>
+         </div>
+        </div>
+        <div>
+         <h3 class="font-display text-2xl font-800 mb-2" style="color: #2d2d2d;">Trendyol</h3>
+         <p class="text-sm opacity-80" style="color: #2d2d2d;">CottoVera Trendyol Mağazası</p>
+        </div><button class="inline-flex items-center gap-2 px-6 py-3 font-700 text-sm rounded-full" style="background: #ffffff; color: #e8c0b0; transition: all 0.3s ease;"> Mağazayı Ziyaret Et <i data-lucide="arrow-right" class="w-4 h-4"></i> </button>
+       </div></a> <!-- Hepsiburada --> <a href="https://www.hepsiburada.com/magaza/cottovera" target="_blank" rel="noopener noreferrer" class="store-btn group p-8 rounded-2xl text-center transform transition-all" style="background: linear-gradient(135deg, #f5d5c8, #fce4dc); border: 2px solid rgba(232,192,176,0.3);">
+       <div class="space-y-4">
+        <div class="flex justify-center">
+         <div class="w-16 h-16 rounded-xl flex items-center justify-center" style="background: rgba(255,255,255,0.6);">
+          <i data-lucide="package" class="w-8 h-8" style="color: #e8c0b0;"></i>
+         </div>
+        </div>
+        <div>
+         <h3 class="font-display text-2xl font-800 mb-2" style="color: #2d2d2d;">Hepsiburada</h3>
+         <p class="text-sm opacity-80" style="color: #2d2d2d;">CottoVera Hepsiburada Mağazası</p>
+        </div><button class="inline-flex items-center gap-2 px-6 py-3 font-700 text-sm rounded-full" style="background: #ffffff; color: #e8c0b0; transition: all 0.3s ease;"> Mağazayı Ziyaret Et <i data-lucide="arrow-right" class="w-4 h-4"></i> </button>
+       </div></a>
+     </div>
+    </div>
+   </section><!-- FOOTER -->
+   <footer class="py-12 px-6" style="border-top: 1px solid rgba(232,192,176,0.2);">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+     <p class="font-display text-xl font-800" style="color: #e8c0b0;">CottoVera</p>
+     <p class="text-sm opacity-60">© 2024 CottoVera. Tüm hakları saklıdır.</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+const defaultConfig = {
+  brand_name: 'CottoVera',
+  tagline: 'Bebek Modası',
+  hero_text: 'Doğal, yumuşak ve konforlu.',
+  collection_title: 'Bu Sezonun Koleksiyonu',
+  primary_color: '#e8c0b0',
+  background_color: '#faf8f6',
+  text_color: '#2d2d2d',
+  font_family: 'Montserrat',
+  font_size: 16
+};
+
+function applyConfig(config) {
+  const c = { ...defaultConfig, ...config };
+  
+  document.getElementById('brand-name').textContent = c.brand_name;
+  document.getElementById('brand-title').textContent = c.brand_name;
+  document.getElementById('hero-text').textContent = c.hero_text;
+  document.getElementById('collection-title').textContent = c.collection_title;
+  
+  const app = document.getElementById('app');
+  app.style.background = c.background_color;
+  app.style.color = c.text_color;
+  
+  document.querySelectorAll('[style*="color: #e8c0b0"], [style*="background: linear-gradient"], [style*="border-color"]').forEach(el => {
+    const style = el.getAttribute('style') || '';
+    if (style.includes('#e8c0b0')) {
+      el.style.color = c.primary_color;
+    }
+  });
+
+  document.querySelectorAll('.font-display').forEach(el => {
+    el.style.fontFamily = `${c.font_family}, sans-serif`;
+  });
+}
+
+window.elementSdk.init({
+  defaultConfig,
+  onConfigChange: async (config) => applyConfig(config),
+  mapToCapabilities: (config) => ({
+    recolorables: [
+      {
+        get: () => config.primary_color || defaultConfig.primary_color,
+        set: (v) => {
+          config.primary_color = v;
+          window.elementSdk.setConfig({ primary_color: v });
+        }
+      },
+      {
+        get: () => config.background_color || defaultConfig.background_color,
+        set: (v) => {
+          config.background_color = v;
+          window.elementSdk.setConfig({ background_color: v });
+        }
+      },
+      {
+        get: () => config.text_color || defaultConfig.text_color,
+        set: (v) => {
+          config.text_color = v;
+          window.elementSdk.setConfig({ text_color: v });
+        }
+      }
+    ],
+    borderables: [],
+    fontEditable: {
+      get: () => config.font_family || defaultConfig.font_family,
+      set: (v) => {
+        config.font_family = v;
+        window.elementSdk.setConfig({ font_family: v });
+      }
+    },
+    fontSizeable: {
+      get: () => config.font_size || defaultConfig.font_size,
+      set: (v) => {
+        config.font_size = v;
+        window.elementSdk.setConfig({ font_size: v });
+      }
+    }
+  }),
+  mapToEditPanelValues: (config) => new Map([
+    ['brand_name', config.brand_name || defaultConfig.brand_name],
+    ['tagline', config.tagline || defaultConfig.tagline],
+    ['hero_text', config.hero_text || defaultConfig.hero_text],
+    ['collection_title', config.collection_title || defaultConfig.collection_title]
+  ])
+});
+
+// Mobile menu
+document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+  document.getElementById('mobile-menu').classList.toggle('hidden');
+});
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('mobile-menu').classList.add('hidden');
+    }
+  });
+});
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('section:not(:first-child)').forEach(section => {
+  section.style.opacity = '0';
+  section.style.transform = 'translateY(20px)';
+  section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+  observer.observe(section);
+});
+
+lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9e94210bc6f49904',t:'MTc3NTY4MTI2Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
